@@ -1,0 +1,16 @@
+﻿.venv/
+__pycache__/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+vectorstore/
+rag_assistant/data/
+frontend/node_modules/
+frontend/dist/
+node_modules/
+app.py.txt
+*.db
+*.sqlite
+*.sqlite3
+*.log
